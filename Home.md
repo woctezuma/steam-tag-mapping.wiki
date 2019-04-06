@@ -16,7 +16,7 @@ In 2017, all the existing Steam tags were readily available from SteamSpy API.
 
 ### Overview
 
-![Map of Steam tags](img/O2vwzoy.png)
+![Map of Steam tags](img/xJyiBfQ.png)
 
 ### Zoom-in on the "Visual Novel" tag
 
