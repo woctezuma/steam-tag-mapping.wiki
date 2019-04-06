@@ -2,8 +2,9 @@
 
 ## Results obtained in April 2019
 
-Data is obtained with [`steamtags`](https://github.com/woctezuma/match-steam-tags) PyPI package to request and merge data from SteamSpy API.
-Only the subset of tags applied to the top 100 most played games in the past 2 weeks are considered.
+The subset of tags applied to the top 100 most played games in the past 2 weeks are considered.
+
+Data is obtained with [`steamtags`](https://github.com/woctezuma/match-steam-tags) to request & merge data from SteamSpy API.
 
 ### Overview
 
@@ -11,7 +12,7 @@ Only the subset of tags applied to the top 100 most played games in the past 2 w
 
 ## Results obtained in July 2017
 
-In 2017, all the existing Steam tags were readily available from SteamSpy API,
+In 2017, all the existing Steam tags were readily available from SteamSpy API.
 
 ### Overview
 
