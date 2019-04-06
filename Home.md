@@ -7,7 +7,7 @@ Only the subset of tags applied to the top 100 most played games in the past 2 w
 
 ### Overview
 
-![Map of Steam tags](img/2019_04_06_map.png)
+![Map of Steam tags](img/QuUcF85.png)
 
 ## Results obtained in July 2017
 
