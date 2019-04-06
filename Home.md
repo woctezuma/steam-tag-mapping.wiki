@@ -18,7 +18,7 @@ All the available tags could be considered.
 
 ![Map of Steam tags](img/O2vwzoy.png)
 
-### Zoom-in
+### Zoom-in on the "Visual Novel" tag
 
 ![Zoom on Visual Novel](img/tD5yZQ7.png)
 
