@@ -11,8 +11,7 @@ Only the subset of tags applied to the top 100 most played games in the past 2 w
 
 ## Results obtained in July 2017
 
-In 2017, data could be obtained directly from SteamSpy API.
-All the available tags could be considered.
+In 2017, all the existing Steam tags were readily available from SteamSpy API,
 
 ### Overview
 
