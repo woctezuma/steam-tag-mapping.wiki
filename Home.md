@@ -2,7 +2,7 @@
 
 ## Results obtained in April 2019
 
-Data is obtained with [`steamtags`] PyPI package to requet and merge data from SteamSpy API.
+Data is obtained with [`steamtags`] PyPI package to request and merge data from SteamSpy API.
 Only the subset of tags applied to the top 100 most played games in the past 2 weeks are considered.
 
 ### Overview
